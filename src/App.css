@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#todo_wrapper {
+  display: flex;
+  justify-content: center;
+  /* align-items: ; */
+}
+
+#todo_wrapper .todos {
+  border: 1.2px solid #111;
+  padding: 20px;
+  width: 700px;
+}
+
+#todo_wrapper form {
+  width: 700px;
+  display: flex;
+  justify-content: center;
+}
+#todo_wrapper form label {
+  font-size: 20px;
+  /* width: 100%; */
+}
+#todo_wrapper form input {
+  font-size: 20px;
+  height: 35px;
+  padding: 10px 5px;
+}
+
+#todo_wrapper form button {
+  height: 35px;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 5px 15px;
+}
+
+#todo_wrapper p {
+  font-size: 30px;
+  color: blue;
+  margin-top: 15px;
+}
+#todo_wrapper .index {
+  font-size: 25px;
+  background-color: blue;
+  color: white;
+  padding: 4px 6px;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+
+.resetTodos {
+  background-color: black;
+  color: white;
+  font-size: 16px;
+  padding: 5px 20px;
+  cursor: pointer;
+}
+
+.deleteTodo {
+  background-color: tomato;
+  color: #fff;
+
+  padding: 4px 6px;
+  border-radius: 50%;
+  float: right;
+}
+.completeTodo {
+  background-color: green;
+  color: #fff;
+
+  padding: 4px 6px;
+  border-radius: 50%;
+  float: right;
+}
+
+.todo {
+  position: relative;
+}
+
+.editTodo {
+  background-color: black;
+  color: #fff;
+  float: right;
+  padding: 4px 6px;
+  border-radius: 50%;
+}
