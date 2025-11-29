@@ -1,4 +1,4 @@
-const BASE_URL = "http://localhost:3000";
+const BASE_URL = "https://todo-backend-oyu1.onrender.com";
 
 export const getTodos = () => {
   return fetch(`${BASE_URL}/todo`);
